@@ -32,7 +32,7 @@ local ALLOWED_USER_IDS = { [4027597686] = true }
 
 -- Wklej tu ID swojej animacji "patrzenia w ziemię" (sam numer albo rbxassetid://...).
 -- Zostaw "" jeśli wolisz wpisywać je w menu w grze (Misc > Anti-aim animation).
-local DEFAULT_LEAN_ANIM_ID = "103326523588302"
+local DEFAULT_LEAN_ANIM_ID = "79480770273758"
 local ENFORCE_ALLOWLIST = false   -- ustaw true tylko jeśli chcesz blokować innych
 if ENFORCE_ALLOWLIST and not ALLOWED_USER_IDS[player.UserId] then
 	warn("[Projekt HVH] ZABLOKOWANE: Twoje UserId to " .. tostring(player.UserId)
