@@ -5164,7 +5164,7 @@ s:Toggle("Highlight target", "aimTargetHl", false)
 
 s = tabAim:Section("right", "Hitbox expander")
 s:Toggle("Enabled", "hbOn", false)
-s:Slider("Size", "hbSize", 2, 40, 8, 1)
+s:Slider("Size", "hbSize", 2, 100, 8, 1)
 s:Slider("Transparency", "hbTransparency", 0, 1, 0.6, 0.05)
 s:Dropdown("Part", "hbPart", { "Head", "HumanoidRootPart", "Both" }, "HumanoidRootPart")
 s:Toggle("Team check", "hbTeam", false)
